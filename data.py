@@ -1,11 +1,11 @@
-"""AI Agent Memory Directory — curated registry.
+"""AI Agent Memory Directory - curated registry.
 
-A catalog of **memory systems for AI agents** — libraries and services that give
+A catalog of **memory systems for AI agents** - libraries and services that give
 LLM agents long-term, persistent, and/or graph-structured memory across turns
 and sessions: general memory frameworks, knowledge-graph memory, and managed
 memory services.
 
-This is a focused, fast-moving space — it is distinct from a vector-database or
+This is a focused, fast-moving space - it is distinct from a vector-database or
 RAG-framework list (those store/retrieve documents; these manage an agent's
 evolving memory/state). Each entry records: name, org, category, whether it is
 open source, its license (or "Proprietary"), a short note, and a canonical link
@@ -46,7 +46,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public agent-memory systems (links only).
+# Registry - curated, public agent-memory systems (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -71,6 +71,10 @@ TOOLS: list[Tool] = [
          "https://github.com/khoj-ai/khoj", True, "AGPL-3.0",
          note="Personal AI / second brain with memory over your notes & docs.",
          tags=("second-brain", "personal")),
+    Tool("org-brain-generator", "Teleion Labs", Category.memory_framework,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+         note="Pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, bidirectional Markdown/Obsidian vault sync, and zero-dependency STDIO + HTTP /mcp/v1 MCP server.",
+         tags=("org-brain", "epistemic", "obsidian", "mcp", "stdlib")),
 
     # --- Knowledge-graph memory ---
     Tool("Graphiti", "Zep", Category.knowledge_graph_memory,
@@ -95,4 +99,8 @@ TOOLS: list[Tool] = [
          "https://www.letta.com", False, "Proprietary",
          note="Hosted platform for deploying stateful, memory-equipped agents.",
          tags=("hosted", "agents")),
+    Tool("Teleion Labs Analog Org Brain & Policy Contradiction Shield", "Teleion Labs", Category.managed_service,
+         "https://teleionlabs.com", False, "Proprietary",
+         note="Hosted Analog 0-100 Epistemic Org Brain and Policy Contradiction Shield scoring Confidence, Signal Strength, and Contention across organizational memory.",
+         tags=("hosted", "org-brain", "epistemic", "contradiction-shield", "mcp")),
 ]

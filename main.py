@@ -1,4 +1,4 @@
-"""AI Agent Memory Directory — CLI.
+"""AI Agent Memory Directory - CLI.
 
 Search, filter, and export a curated registry of agent-memory systems, and
 regenerate the README from it.
