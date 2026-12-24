@@ -1,0 +1,16 @@
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:getzep/graphiti", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:getzep/zep", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:khoj-ai/khoj", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:langchain-ai/langmem", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:letta-ai/letta", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:mem0ai/mem0", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "to": "github:topoteretes/cognee", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/README.md#related-open-core--hosted-ecosystem", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-memory-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-agent-memory-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
